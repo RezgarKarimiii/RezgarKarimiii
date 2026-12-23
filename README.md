@@ -20,6 +20,8 @@
 | [N-gram analyzer](https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/dataset.py) | Finds the most frequent bigrams and trigrams in a text | Python |
 | [TF-IDF from scratch](https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/Tamrin.py) | TF-IDF and cosine similarity without ML libraries | Python |
 
+**🔒 Private projects:** `unime` · `Baver` · `sedanegar`
+
 ### 📊 Activity
 
 ![Streak](https://streak-stats.demolab.com?user=RezgarKarimiii&theme=dark&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353)
