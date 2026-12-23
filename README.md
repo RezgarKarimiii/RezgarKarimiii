@@ -1,31 +1,16 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Rezgar Karimi, Python and web development, Sanandaj, Iran"></picture>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:006d32,100:39d353&height=200&text=Rezgar%20Karimi&fontSize=48&fontColor=ffffff&fontAlignY=38)
+### Projects
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;Python+%7C+HTML+%7C+CSS+%7C+JavaScript;Always+learning)
+<p align="center">
+<a href="https://github.com/RezgarKarimiii/mizman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mizman-dark.svg"><img src="assets/mizman-light.svg" width="400" alt="Mizman: Table booking for cafes and restaurants (MVP)"></picture></a>
+<a href="https://github.com/RezgarKarimiii/camera-free-driver-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/driver-dark.svg"><img src="assets/driver-light.svg" width="400" alt="Driver monitoring: Driver state from vehicle motion, without a camera"></picture></a>
+<a href="https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/laundry-dark.svg"><img src="assets/laundry-light.svg" width="400" alt="Laundry order form: Persian order form with live price totals"></picture></a>
+<a href="https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/dataset.py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ngram-dark.svg"><img src="assets/ngram-light.svg" width="400" alt="N-gram analyzer: Most frequent bigrams and trigrams in a text"></picture></a>
+<a href="https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/Tamrin.py"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tfidf-dark.svg"><img src="assets/tfidf-light.svg" width="400" alt="TF-IDF from scratch: Text similarity without ML libraries"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/private-dark.svg"><img src="assets/private-light.svg" width="400" alt="In private repos: unime, Baver and sedanegar"></picture>
+</p>
 
-📍 Sanandaj, Iran
+### Tools
 
-### 🛠 Skills
-
-![Skills](https://skillicons.dev/icons?i=python,html,css,js,git,github&theme=dark)
-
-### 📌 Projects
-
-| Project | About | Language |
-|:--|:--|:--|
-| [mizman](https://github.com/RezgarKarimiii/mizman) | Cafe and restaurant table booking (MVP) | HTML |
-| [camera-free-driver-monitoring](https://github.com/RezgarKarimiii/camera-free-driver-monitoring) (fork) | Driver state monitoring from vehicle motion signals | Python |
-| [Laundry order form](https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/index.html) | Persian order form with live price totals | HTML, CSS, JS |
-| [N-gram analyzer](https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/dataset.py) | Finds the most frequent bigrams and trigrams in a text | Python |
-| [TF-IDF from scratch](https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/Tamrin.py) | TF-IDF and cosine similarity without ML libraries | Python |
-
-**🔒 Private projects:** `unime` · `Baver` · `sedanegar`
-
-### 📊 Activity
-
-![Streak](https://streak-stats.demolab.com?user=RezgarKarimiii&theme=dark&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353)
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:39d353,100:0d1117&height=100&section=footer)
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,html,css,js,tailwind,git,github&theme=dark"><img src="https://skillicons.dev/icons?i=python,html,css,js,tailwind,git,github&theme=light" height="44" alt="Python, HTML, CSS, JavaScript, Tailwind CSS, Git, GitHub"></picture>
