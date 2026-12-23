@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Rezgar Karimi, Python and web development, Sanandaj, Iran">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Rezgar Karimi, Full-stack web and Python, Sanandaj, Iran">
 <style>.p{animation:p 6s ease-in-out infinite}.l{animation:l .5s ease-out both}@keyframes p{50%{opacity:.35}}@keyframes l{from{opacity:0;transform:translateX(-8px)}}@media(prefers-reduced-motion:reduce){.p,.l{animation:none}}</style>
 <rect x="1" y="1" width="1198" height="378" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><text x="46" y="136" font-size="76" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Rezgar Karimi</text>
-<text x="50" y="188" font-size="29" fill="#3fb950" font-weight="600">Python and web development</text>
+<text x="50" y="188" font-size="29" fill="#3fb950" font-weight="600">Full-stack web and Python</text>
 <text x="50" y="230" font-size="23" fill="#9198a1">Sanandaj, Iran</text></g>
 <rect x="690" y="44" width="462" height="206" rx="12" fill="#151b23" stroke="#30363d" stroke-width="1.5"/>
 <path d="M690 86H1152" stroke="#30363d" stroke-width="1.5"/><text x="712" y="71" font-family="ui-monospace,'SF Mono',Consolas,'Liberation Mono',monospace" font-size="16" fill="#9198a1">similarity.py</text>
