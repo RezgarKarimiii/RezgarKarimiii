@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Rezgar Karimi, Full-stack web and Python, BSc in Computer Engineering, Sanandaj, Iran"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg"><img src="assets/profile-header-light.svg" width="100%" alt="Rezgar Karimi, Full-stack web and Python, BSc in Computer Engineering, Sanandaj, Iran"></picture>
 
 ### Projects
 
