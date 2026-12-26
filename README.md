@@ -4,8 +4,8 @@
 
 <p align="center">
 <a href="https://uni-me.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/unime-dark.svg"><img src="assets/unime-light.svg" width="400" alt="Uni Me: Student assistant for the University of Kurdistan"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sedanegar-dark.svg"><img src="assets/sedanegar-light.svg" width="400" alt="Sedanegar: Persian speech to text with summaries and PDF export"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/baver-dark.svg"><img src="assets/baver-light.svg" width="400" alt="Baver: Online service desk for forms, documents and payments"></picture>
+<a href="https://github.com/RezgarKarimiii/RezgarKarimiii/tree/main/projects/sedanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sedanegar-dark.svg"><img src="assets/sedanegar-light.svg" width="400" alt="Sedanegar: Persian speech to text with summaries and PDF export"></picture></a>
+<a href="https://github.com/RezgarKarimiii/RezgarKarimiii/tree/main/projects/baver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/baver-dark.svg"><img src="assets/baver-light.svg" width="400" alt="Baver: Online service desk for forms, documents and payments"></picture></a>
 <a href="https://github.com/RezgarKarimiii/mizman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mizman-dark.svg"><img src="assets/mizman-light.svg" width="400" alt="Mizman: Table booking for cafes and restaurants (MVP)"></picture></a>
 <a href="https://github.com/RezgarKarimiii/camera-free-driver-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/driver-dark.svg"><img src="assets/driver-light.svg" width="400" alt="Driver monitoring: Driver state from vehicle motion, without a camera"></picture></a>
 <a href="https://github.com/RezgarKarimiii/RezgarKarimiii/blob/main/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/laundry-dark.svg"><img src="assets/laundry-light.svg" width="400" alt="Laundry order form: Persian order form with live price totals"></picture></a>
